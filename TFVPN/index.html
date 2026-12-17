@@ -1,1 +1,102 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="TF Software — independent software development and AI integration."><title>TF Software | Technology with purpose</title><style>*{box-sizing:border-box}body{margin:0;background:#0b1422;color:#e9eff8;font:16px/1.65 system-ui,sans-serif}main,header,footer{max-width:1100px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #29394c}.brand{font-weight:800;letter-spacing:.08em}a,.mark,.eyebrow{color:#6ee7db}nav a{text-decoration:none}.hero{padding:80px 0 60px;max-width:800px}h1{font-size:clamp(42px,7vw,78px);line-height:1.05;letter-spacing:-.045em;margin:16px 0 24px}h2{font-size:30px}p{color:#b7c7da}.eyebrow{letter-spacing:.14em;font-size:13px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.tile{background:#142235;border:1px solid #2b3c51;border-radius:16px;padding:25px}.tile h3{margin-top:0}.about{padding:42px 0}footer{border-top:1px solid #29394c;color:#aabbd0;font-size:14px}html{scroll-behavior:smooth}</style></head><body><header><div class="brand"><span class="mark">TF</span> SOFTWARE</div><nav><a href="#projects">Projects</a> &nbsp; <a href="#about">About</a></nav></header><main><section class="hero"><div class="eyebrow">INDEPENDENT SOFTWARE DEVELOPMENT</div><h1>Technology with purpose.</h1><p>TF Software explores practical applications of artificial intelligence, voice interfaces, document imaging and developer tools. Our focus is building useful, accessible software that puts people in control.</p></section><section id="projects"><h2>Areas of development</h2><div class="grid"><article class="tile"><h3>AI Browser</h3><p>A browser project exploring conversational AI, configurable voice providers, speech recognition and text-to-speech.</p></article><article class="tile"><h3>Developer tools</h3><p>Software development workflows, AI-assisted coding and integrations with external services.</p></article><article class="tile"><h3>Document imaging</h3><p>Projects focused on document processing, scanning and practical desktop productivity.</p></article></div></section><section class="about" id="about"><h2>About TF Software</h2><p>We are developing software that brings emerging technologies into everyday workflows, with an emphasis on usability, flexible integrations and user choice.</p><p>Projects described here are in development.</p></section></main><footer>© 2026 TF Software · tfvpn.bid</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="TF Software — independent software development and AI integration."><title>TF Software | Technology with purpose</title><style>
+  :root {
+    color-scheme: dark;
+    --surface: #261836;
+    --border: #694778;
+    --text: #eaebe8;
+    --accent: #edccb0;
+    --crimson: #d30027;
+    --purple: #7826a4;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    font: 16px/1.65 system-ui, sans-serif;
+  }
+
+  main, header, footer { max-width: 1100px; margin: auto; padding: 24px; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid var(--crimson);
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-weight: 800;
+    letter-spacing: .08em;
+  }
+
+  .brand-logo-frame {
+    display: block;
+    position: relative;
+    flex: none;
+    width: 74px;
+    height: 74px;
+  }
+
+  .brand-logo {
+    position: absolute;
+    width: 104px;
+    height: auto;
+    max-width: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    clip-path: polygon(
+      35.32% 8.47%, 65.32% 8.47%, 71.82% 8.93%,
+      75.97% 9.98%, 79.35% 11.95%, 81.82% 14.83%,
+      83.51% 18.46%, 84.55% 22.84%, 85.06% 28.14%,
+      85.19% 71.86%, 84.68% 77.00%, 83.51% 81.54%,
+      81.69% 85.17%, 78.83% 88.05%, 75.45% 90.02%,
+      71.43% 90.92%, 66.88% 91.38%, 31.95% 91.38%,
+      27.40% 90.77%, 23.51% 89.56%, 20.52% 87.44%,
+      18.18% 84.57%, 16.62% 81.09%, 15.45% 76.40%,
+      14.81% 71.26%, 14.55% 31.32%, 14.81% 25.57%,
+      15.45% 20.42%, 16.75% 16.49%, 19.09% 13.31%,
+      22.21% 11.04%, 25.71% 9.53%, 29.87% 8.77%
+    );
+  }
+
+  a, .eyebrow { color: var(--accent); }
+  nav a { text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .hero {
+    margin-bottom: 36px;
+    padding: clamp(30px, 7vw, 76px) clamp(22px, 6vw, 62px);
+    border-radius: 22px;
+  }
+  body {
+    background:
+      linear-gradient(#050508f2, #050508f2),
+      linear-gradient(126deg, var(--crimson), var(--purple) 71%, var(--surface));
+  }
+  .hero, .tile {
+    background:
+      linear-gradient(#10121b26, #10121b26),
+      linear-gradient(126deg, var(--crimson), var(--purple) 71%, var(--surface));
+  }
+  .hero p { max-width: 58ch; }
+  h1 { font-size: clamp(42px, 7vw, 78px); line-height: 1.05; letter-spacing: -.045em; margin: 16px 0 24px; }
+  h2 { font-size: 30px; }
+  .eyebrow { color: var(--text); letter-spacing: .14em; font-size: 13px; font-weight: 700; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 18px; }
+  .tile { border: 1px solid var(--border); border-radius: 16px; padding: 25px; }
+  .tile h3 { margin-top: 0; }
+  .about { padding: 42px 0; }
+  footer { border-top: 1px solid var(--border); font-size: 14px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style></head><body><header><div class="brand"><span class="brand-logo-frame"><img class="brand-logo" src="assets/tf-logo.png" width="770" height="661" alt=""></span><span>TF SOFTWARE</span></div><nav><a href="#projects">Projects</a> &nbsp; <a href="#about">About</a></nav></header><main><section class="hero"><div class="eyebrow">INDEPENDENT SOFTWARE DEVELOPMENT</div><h1>Technology with purpose.</h1><p>TF Software explores practical applications of artificial intelligence, voice interfaces, document imaging and developer tools. Our focus is building useful, accessible software that puts people in control.</p></section><section id="projects"><h2>Areas of development</h2><div class="grid"><article class="tile"><h3>AI Browser</h3><p>A browser project exploring conversational AI, configurable voice providers, speech recognition and text-to-speech.</p></article><article class="tile"><h3>Developer tools</h3><p>Software development workflows, AI-assisted coding and integrations with external services.</p></article><article class="tile"><h3>Document imaging</h3><p>Projects focused on document processing, scanning and practical desktop productivity.</p></article></div></section><section class="about" id="about"><h2>About TF Software</h2><p>We are developing software that brings emerging technologies into everyday workflows, with an emphasis on usability, flexible integrations and user choice.</p><p>Projects described here are in development.</p></section></main><footer>© 2026 TF Software · tfvpn.bid</footer></body></html>
